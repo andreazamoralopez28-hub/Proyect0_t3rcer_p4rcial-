@@ -17,9 +17,12 @@ le explicamos nuestra dinámica (también nuestra intención de usar Streamlit y
 
 
 
+
+
 **Ejemplo de cómo Gemini nos fue dando el código**
 
 <img width="594" height="705" alt="Captura de pantalla 2026-12-03 a la(s) 9 31 57 a m" src="https://github.com/user-attachments/assets/b0325875-058b-43a9-b145-3d836db238cc" />
+
 
 
 Como se puede observar, el código lo divide en dos partes, una para pasarlo nuestra terminal y el otro para poder pasarlo a Visual Studio Code, y así mismo paso por paso, lo fuimos pasando, como se puede ver a continuación: 
@@ -27,9 +30,12 @@ Como se puede observar, el código lo divide en dos partes, una para pasarlo nue
 <img width="716" height="442" alt="Captura de pantalla 2026-12-03 a la(s) 9 38 14 a m" src="https://github.com/user-attachments/assets/f7997b83-0cce-4b52-8b43-984657e1be4b" />
 *aquí el código en terminal*
 
+
+
 <img width="617" height="383" alt="Captura de pantalla 2026-12-03 a la(s) 9 38 56 a m" src="https://github.com/user-attachments/assets/3c76251c-ce0b-4ec2-8fa6-50ca02d93912" />
 
 *aquí en Visual Studio Code* 
+
 
 
 **AVANCES**
@@ -37,5 +43,6 @@ Como se puede observar, el código lo divide en dos partes, una para pasarlo nue
 Ya con el código desglosado procedemos a comprobar cada parte
 
 <img width="559" height="247" alt="Captura de pantalla 2026-12-03 a la(s) 9 44 05 a m" src="https://github.com/user-attachments/assets/d3e02920-4b75-45d2-8fdf-34fe54ba09e9" />
+
 
 Aquí en la parte de la calculadora para los gatitos es más sencillo, ya que realmente para ellos, no importa la la raza ni tampoco el peso, ya que no hay mucha diferencia entre si realmente.
