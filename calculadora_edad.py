@@ -62,3 +62,15 @@ def calcular_edad_humana(
     if mascota == "perro":
         return calcular_edad_humana_perro(edad_total, tamano)
     raise ValueError("Tipo de mascota no soportado.")
+
+def obtener_etapa_vida(edad_humana: float) -> str:
+    """Clasifica la etapa de vida aproximada según la edad humana estimada."""
+    if edad_humana < 0:
+        raise ValueError("La edad humana no puede ser negativa.")
+    if edad_humana < 18.0:
+        return "Joven / en crecimiento"
+    if edad_humana < 45.0:
+        return "Adulto joven"
+    if edad_humana < 65.0:
+        return "Adulto maduro"
+    return "Senior / adulto mayor"  
