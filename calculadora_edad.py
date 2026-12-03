@@ -48,3 +48,17 @@ def calcular_edad_humana_perro(
     if edad_anios <= 2.0:
         return 15.0 + (edad_anios - 1.0) * 9.0
     return 24.0 + (edad_anios - 2.0) * FACTORES_PERRO_ADULTO[tamano]
+
+def calcular_edad_humana(
+    mascota: TipoMascota,
+    anios: int,
+    meses: int = 0,
+    tamano: TamanoPerro = "mediano",
+) -> float:
+    """Punto de entrada único para calcular la edad humana de perro o gato."""
+    edad_total = edad_a_anios_totales(anios, meses)
+    if mascota == "gato":
+        return calcular_edad_humana_gato(edad_total)
+    if mascota == "perro":
+        return calcular_edad_humana_perro(edad_total, tamano)
+    raise ValueError("Tipo de mascota no soportado.")
