@@ -1,5 +1,10 @@
 import streamlit as st
 
+from calculadora_edad import (
+    calcular_edad_humana,
+    obtener_etapa_vida,
+)
+
 st.set_page_config(
     page_title="Calculadora de Edad de Mascotas",
     page_icon="🐾",
@@ -49,3 +54,20 @@ if mascota_key == "perro":
         "Grande (> 25 kg)": "grande",
     }
     tamano_key = mapa_tamano[opcion_tamano]
+
+if st.button("Calcular", type="primary"):
+    edad_humana = calcular_edad_humana(
+        mascota=mascota_key,
+        anios=int(anios),
+        meses=int(meses),
+        tamano=tamano_key,
+    )
+    etapa = obtener_etapa_vida(edad_humana)
+
+    st.divider()
+    st.metric(label="Edad equivalente en años humanos", value=f"{edad_humana:.1f}")
+    st.info(f"**Etapa aproximada:** {etapa}")
+    st.caption(
+        "Estimación orientativa sujeta a raza, genética, peso, alimentación y"
+        " control veterinario."
+    )
