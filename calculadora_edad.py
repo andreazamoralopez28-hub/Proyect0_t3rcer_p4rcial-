@@ -17,3 +17,34 @@ def edad_a_anios_totales(anios: int, meses: int) -> float:
     if meses >= 12:
         raise ValueError("Los meses deben estar entre 0 y 11.")
     return float(anios) + (float(meses) / 12.0) 
+
+
+def calcular_edad_humana_gato(edad_anios: float) -> float:
+    """Estima la edad humana de un gato a partir de su edad en años."""
+    if edad_anios < 0:
+        raise ValueError("La edad no puede ser negativa.")
+    if edad_anios == 0:
+        return 0.0
+    if edad_anios <= 1.0:
+        return edad_anios * 15.0
+    if edad_anios <= 2.0:
+        return 15.0 + (edad_anios - 1.0) * 9.0
+    return 24.0 + (edad_anios - 2.0) * 4.0
+
+
+def calcular_edad_humana_perro(
+    edad_anios: float,
+    tamano: TamanoPerro = "mediano",
+) -> float:
+    """Estima la edad humana de un perro según su edad en años y tamaño."""
+    if edad_anios < 0:
+        raise ValueError("La edad no puede ser negativa.")
+    if tamano not in FACTORES_PERRO_ADULTO:
+        raise ValueError("Tamaño de perro no válido.")
+    if edad_anios == 0:
+        return 0.0
+    if edad_anios <= 1.0:
+        return edad_anios * 15.0
+    if edad_anios <= 2.0:
+        return 15.0 + (edad_anios - 1.0) * 9.0
+    return 24.0 + (edad_anios - 2.0) * FACTORES_PERRO_ADULTO[tamano]
