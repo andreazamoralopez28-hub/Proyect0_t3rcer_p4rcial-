@@ -35,3 +35,17 @@ with col2:
         value=0,
         step=1,
     )
+
+tamano_key = "mediano"
+if mascota_key == "perro":
+    opcion_tamano = st.selectbox(
+        "Tamaño del perro",
+        options=["Pequeño (< 10 kg)", "Mediano (10 - 25 kg)", "Grande (> 25 kg)"],
+        index=1,
+    )
+    mapa_tamano = {
+        "Pequeño (< 10 kg)": "pequeno",
+        "Mediano (10 - 25 kg)": "mediano",
+        "Grande (> 25 kg)": "grande",
+    }
+    tamano_key = mapa_tamano[opcion_tamano]
